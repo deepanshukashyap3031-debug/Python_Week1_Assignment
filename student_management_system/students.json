@@ -1,0 +1,58 @@
+[
+    {
+        "student_id": "102",
+        "name": "anu",
+        "age": 34,
+        "course": "java",
+        "marks": 56.0
+    },
+    {
+        "student_id": "105",
+        "name": "deep",
+        "age": 24,
+        "course": "java",
+        "marks": 98.0
+    },
+    {
+        "student_id": "106",
+        "name": "deep",
+        "age": 24,
+        "course": "java",
+        "marks": 89.0
+    },
+    {
+        "student_id": "107",
+        "name": "Mohini",
+        "age": 25,
+        "course": "java0.1",
+        "marks": 90.0
+    },
+    {
+        "student_id": "108",
+        "name": "sheetal",
+        "age": 26,
+        "course": "java",
+        "marks": 88.0
+    },
+    {
+        "student_id": "20260929",
+        "name": "deepanshu",
+        "age": 23,
+        "course": "python",
+        "marks": 89.0
+    },
+    {
+        "student_id": "246",
+        "name": "mohini",
+        "age": 24,
+        "course": "RAS",
+        "marks": 90.0
+    },
+    {
+        "student_id": "202",
+        "name": "kaka",
+        "age": 25,
+        "course": "python",
+        "marks": 56.0
+    }
+]

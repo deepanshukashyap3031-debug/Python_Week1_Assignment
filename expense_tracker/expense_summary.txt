@@ -1,0 +1,11 @@
+===== EXPENSE SUMMARY =====
+
+Total Entries: 4
+Total Spent: Rs. 1250.00
+Highest Expense: Food - Rs. 550.00
+
+Category-wise Expenses:
+Food: Rs. 550.00
+food: Rs. 450.00
+Travel: Rs. 150.00
+travel: Rs. 100.00
